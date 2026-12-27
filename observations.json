@@ -1,0 +1,1430 @@
+{
+ "cases": [
+  [
+   {
+    "A": "家庭学習用のカードを作る",
+    "B": "教員用の授業キットを作る",
+    "domain": "business",
+    "phase": 2,
+    "q": "教材会社が小学生向けに参入"
+   },
+   {
+    "A": "同じ資格の上級者向け講座",
+    "B": "隣接する別資格の入門講座",
+    "domain": "business",
+    "phase": 1,
+    "q": "専門資格の学習サービスの拡大"
+   },
+   {
+    "A": "地域団体に練習場所を貸す",
+    "B": "自社で演技教室を運営",
+    "domain": "business",
+    "phase": 0,
+    "q": "地方の劇場の空き時間を活用"
+   },
+   {
+    "A": "準備と片付けを含む一括商品を作る",
+    "B": "最小予約単位を短くする",
+    "domain": "business",
+    "phase": 2,
+    "q": "貸会議室の利用が短時間化"
+   },
+   {
+    "A": "読書会と講座のスペースを作る",
+    "B": "専門書の棚を広げる",
+    "domain": "business",
+    "phase": 2,
+    "q": "独立系書店の床面積を再配分"
+   },
+   {
+    "A": "来館困難な読者の利用場面を示す",
+    "B": "人気作品の蔵書を前面に出す",
+    "domain": "sales",
+    "phase": 1,
+    "q": "図書館へ電子書籍を提案"
+   },
+   {
+    "A": "受講者の行動記録を集める",
+    "B": "上司が後日評価する面談を組み込む",
+    "domain": "business",
+    "phase": 2,
+    "q": "企業研修の成果を追跡するサービス"
+   },
+   {
+    "A": "既存の園と共同で空き枠を提供",
+    "B": "曜日を限定して自社で運営",
+    "domain": "business",
+    "phase": 0,
+    "q": "夜間保育の需要が読めない"
+   },
+   {
+    "A": "空室期間を短くする募集案",
+    "B": "修繕費の見通しを示す保全案",
+    "domain": "sales",
+    "phase": 0,
+    "q": "不動産管理の乗り換え提案"
+   },
+   {
+    "A": "労務相談の予約枠を案内",
+    "B": "契約書の簡易点検を案内",
+    "domain": "sales",
+    "phase": 1,
+    "q": "法律事務所の顧問契約の入口"
+   },
+   {
+    "A": "自宅で試せる素材見本を送る",
+    "B": "設置イメージの合成画像を作る",
+    "domain": "sales",
+    "phase": 2,
+    "q": "高額な家具をオンラインで売る"
+   },
+   {
+    "A": "働く人の要望に沿う品ぞろえを示す",
+    "B": "売上連動の還元条件を示す",
+    "domain": "sales",
+    "phase": 0,
+    "q": "飲料メーカーが自販機設置を提案"
+   },
+   {
+    "A": "著者の短い音声紹介を用意",
+    "B": "店員が使える選書チャートを用意",
+    "domain": "sales",
+    "phase": 0,
+    "q": "出版社が書店で新刊の扱いを増やす"
+   },
+   {
+    "A": "休日の入場を時間指定にする",
+    "B": "平日だけの企画展示",
+    "domain": "business",
+    "phase": 0,
+    "q": "美術館の来場が休日に集中"
+   },
+   {
+    "A": "未販売品を加工品に転用",
+    "B": "夕方の割引を仕組み化",
+    "domain": "business",
+    "phase": 2,
+    "q": "地域の直売所で売れ残りが多い"
+   },
+   {
+    "A": "夜間だけの受付プラン",
+    "B": "混雑時だけの応援プラン",
+    "domain": "sales",
+    "phase": 1,
+    "q": "コールセンター代行を初めて提案"
+   },
+   {
+    "A": "家族全員が参加できる日程を訴求",
+    "B": "子どもの自然な表情を作る工夫を訴求",
+    "domain": "sales",
+    "phase": 1,
+    "q": "写真館の入園記念キャンペーン"
+   },
+   {
+    "A": "少人数の固定クラスを増やす",
+    "B": "講師を選べる予約枠を増やす",
+    "domain": "business",
+    "phase": 0,
+    "q": "語学学校が講師の稼働を改善"
+   },
+   {
+    "A": "出張点検の便利さを訴える",
+    "B": "車検の一括管理を訴える",
+    "domain": "sales",
+    "phase": 1,
+    "q": "自動車整備の法人契約を増やす"
+   },
+   {
+    "A": "第三者検査の項目を詳しく掲載",
+    "B": "整備担当が動画で状態を説明",
+    "domain": "sales",
+    "phase": 2,
+    "q": "建機の中古販売で不安を減らす"
+   },
+   {
+    "A": "長期で季節変化まで試してもらう",
+    "B": "短期で多数の店舗を回す",
+    "domain": "sales",
+    "phase": 1,
+    "q": "環境測定器の販売店が実機を貸す"
+   },
+   {
+    "A": "一部を個室に改装",
+    "B": "集中作業の時間帯を設定",
+    "domain": "business",
+    "phase": 2,
+    "q": "シェアオフィスの静音席が不足"
+   },
+   {
+    "A": "卒業生が仕事を実演",
+    "B": "在校生が授業を実演",
+    "domain": "sales",
+    "phase": 2,
+    "q": "専門学校の入学相談会で訴求"
+   },
+   {
+    "A": "技術仕様書の一部を訳す",
+    "B": "過去の翻訳の用語揺れを指摘",
+    "domain": "sales",
+    "phase": 1,
+    "q": "製造業向け翻訳サービスの試用"
+   },
+   {
+    "A": "参加者同士で課題を見せ合う",
+    "B": "短い章に分けて達成感を出す",
+    "domain": "business",
+    "phase": 1,
+    "q": "動画講座の途中離脱を抑える"
+   },
+   {
+    "A": "短期出店を入れ替えて運営",
+    "B": "地元の常設店を誘致",
+    "domain": "business",
+    "phase": 1,
+    "q": "商店街の空き店舗を再生する"
+   },
+   {
+    "A": "バイヤー向けに原価比較を添える",
+    "B": "店頭スタッフ向けに試食手順を添える",
+    "domain": "sales",
+    "phase": 2,
+    "q": "食品卸が小売チェーンに試食を提案"
+   },
+   {
+    "A": "編集部の負担軽減を中心に据える",
+    "B": "読み手アンケートを中心に据える",
+    "domain": "sales",
+    "phase": 2,
+    "q": "社内報制作の営業資料を刷新"
+   },
+   {
+    "A": "支店の担当者向け勉強会",
+    "B": "取引先経営者向け相談会",
+    "domain": "sales",
+    "phase": 1,
+    "q": "地方銀行との共同販売で最初に試す"
+   },
+   {
+    "A": "交換しやすい電池構造へ改良",
+    "B": "送信頻度を抑える省電力モード",
+    "domain": "business",
+    "phase": 1,
+    "q": "小型センサーの電池寿命を延ばす"
+   },
+   {
+    "A": "来期の交換計画を具体化",
+    "B": "予防保全で避けた停止時間を説明",
+    "domain": "sales",
+    "phase": 2,
+    "q": "工場の保守契約を更新したい"
+   },
+   {
+    "A": "交換フィルターの販売を中心にする",
+    "B": "機器の貸出料を中心にする",
+    "domain": "business",
+    "phase": 0,
+    "q": "事業所向け給水器の収益源"
+   },
+   {
+    "A": "先輩職員の仕事紹介を企画",
+    "B": "勤務シフトの伝え方を改善",
+    "domain": "sales",
+    "phase": 2,
+    "q": "訪問介護の採用広告を受注したい"
+   },
+   {
+    "A": "入居手続きの代行範囲を広げる",
+    "B": "空室の速報を毎週届ける",
+    "domain": "sales",
+    "phase": 0,
+    "q": "社宅仲介の繁忙期の営業"
+   },
+   {
+    "A": "子ども向け解説を増やす",
+    "B": "対応言語を増やす",
+    "domain": "business",
+    "phase": 1,
+    "q": "音声ガイドの対応範囲を広げる"
+   },
+   {
+    "A": "専任編集者が毎月まとめて処理",
+    "B": "各部門に編集権限を渡す",
+    "domain": "business",
+    "phase": 1,
+    "q": "業務マニュアルの更新が追いつかない"
+   },
+   {
+    "A": "複数担当のチーム制を導入",
+    "B": "指名枠の単価を上げる",
+    "domain": "business",
+    "phase": 1,
+    "q": "家事代行で担当者の指名が増加"
+   },
+   {
+    "A": "前日に相談内容を確認する",
+    "B": "予約時に希望テーマを選んでもらう",
+    "domain": "sales",
+    "phase": 2,
+    "q": "相談予約が直前に取り消される"
+   },
+   {
+    "A": "重複ファイルの削減機能に投資",
+    "B": "過去ファイルを低速領域へ移す",
+    "domain": "business",
+    "phase": 1,
+    "q": "クラウド保存サービスの原価上昇"
+   },
+   {
+    "A": "調理担当がアレルギー対応の流れを実演",
+    "B": "栄養士が献立の工夫を紹介",
+    "domain": "sales",
+    "phase": 1,
+    "q": "給食会社が新規の園に提案"
+   },
+   {
+    "A": "自社の現場写真を使う討議",
+    "B": "事故例に基づく動画講習",
+    "domain": "sales",
+    "phase": 0,
+    "q": "小規模工場への安全教育を提案"
+   },
+   {
+    "A": "物件契約前に座席案を提示",
+    "B": "契約直後に工程表を提示",
+    "domain": "sales",
+    "phase": 0,
+    "q": "内装会社がオフィス移転を受注したい"
+   },
+   {
+    "A": "近隣住民に昼間の体験会を案内",
+    "B": "近隣の企業に福利厚生枠を提案",
+    "domain": "sales",
+    "phase": 0,
+    "q": "スポーツ施設の平日会員を募集"
+   },
+   {
+    "A": "漁港と季節単位で価格を約束",
+    "B": "複数産地を相場で切り替える",
+    "domain": "business",
+    "phase": 0,
+    "q": "海産物の仕入れ価格が不安定"
+   },
+   {
+    "A": "受け取り拠点と提携",
+    "B": "時間指定の変更期限を延ばす",
+    "domain": "business",
+    "phase": 0,
+    "q": "宅配サービスの再配達を減らす"
+   },
+   {
+    "A": "予約専用の作業日を作る",
+    "B": "軽作業専用の窓口を設ける",
+    "domain": "business",
+    "phase": 2,
+    "q": "自転車修理の待ち時間が長い"
+   },
+   {
+    "A": "長期滞在用の設備を増やす",
+    "B": "近隣の公演に合わせた宿泊商品を作る",
+    "domain": "business",
+    "phase": 0,
+    "q": "小型ホテルの空室対策"
+   },
+   {
+    "A": "前回の素材を使った別媒体を提案",
+    "B": "次の催事に合わせた増刷を提案",
+    "domain": "sales",
+    "phase": 0,
+    "q": "販促印刷の追加受注を狙う"
+   },
+   {
+    "A": "視聴者向けの会員特典を作る",
+    "B": "固定スポンサーの枠を設ける",
+    "domain": "business",
+    "phase": 2,
+    "q": "配信番組の収益が安定しない"
+   },
+   {
+    "A": "主要部品を多めに備蓄",
+    "B": "複数の代替調達先を認定",
+    "domain": "business",
+    "phase": 0,
+    "q": "修理部品の欠品リスクが上昇"
+   }
+  ],
+  [
+   {
+    "A": "一括移行と切り戻しの案",
+    "B": "段階ごとに検収する案",
+    "domain": "sales",
+    "phase": 1,
+    "q": "データ移行の見積もりを提出"
+   },
+   {
+    "A": "外部の冷凍物流を使い商圏を広げる",
+    "B": "自前で出荷し顧客の声を拾う",
+    "domain": "business",
+    "phase": 0,
+    "q": "冷凍食品の直販を始める"
+   },
+   {
+    "A": "公開の技術説明会を開く",
+    "B": "近隣自治体の利用事例を整備",
+    "domain": "sales",
+    "phase": 0,
+    "q": "自治体の調達前に製品を知ってほしい"
+   },
+   {
+    "A": "部署ごとに注文をまとめる案",
+    "B": "個人で締切まで変更できる案",
+    "domain": "sales",
+    "phase": 1,
+    "q": "企業向け弁当の定期配送を提案"
+   },
+   {
+    "A": "ホテル専用のパンを試作",
+    "B": "定番の品質を試食で示す",
+    "domain": "sales",
+    "phase": 0,
+    "q": "パン店がホテル向けの納品を開拓"
+   },
+   {
+    "A": "閉店後の清掃を一部実演",
+    "B": "開店時の点検精度を見本で示す",
+    "domain": "sales",
+    "phase": 1,
+    "q": "商業施設へ清掃サービスを提案"
+   },
+   {
+    "A": "徒歩移動の迷いやすい箇所を写真で案内",
+    "B": "遅延時の代替経路を充実",
+    "domain": "business",
+    "phase": 0,
+    "q": "公共交通の乗り換え案内を改善"
+   },
+   {
+    "A": "よく壊れる部分を無償で早期交換",
+    "B": "故障時の訪問日を早める体制を作る",
+    "domain": "business",
+    "phase": 1,
+    "q": "住宅設備の保証対応を改善"
+   },
+   {
+    "A": "電話応対の模擬画面を持参",
+    "B": "待ち時間の簡易分析を持参",
+    "domain": "sales",
+    "phase": 2,
+    "q": "クリニックの受付改善を提案"
+   },
+   {
+    "A": "中央倉庫から急送便を増便",
+    "B": "大学近くに小型在庫拠点",
+    "domain": "business",
+    "phase": 1,
+    "q": "研究用試薬の配送網を整備"
+   },
+   {
+    "A": "限定販売で手作りを維持",
+    "B": "製造を委託して標準化",
+    "domain": "business",
+    "phase": 2,
+    "q": "手作り石けんの生産が限界"
+   },
+   {
+    "A": "屋内の加工体験を始める",
+    "B": "収穫物の定期便を始める",
+    "domain": "business",
+    "phase": 0,
+    "q": "観光農園の収入が天候に左右される"
+   },
+   {
+    "A": "配信事故時の切替を実演",
+    "B": "参加者の反応を見られる画面を実演",
+    "domain": "sales",
+    "phase": 2,
+    "q": "イベント配信の商談で差を出す"
+   },
+   {
+    "A": "完成済みの家を見せる",
+    "B": "予算配分の個別相談を受ける",
+    "domain": "sales",
+    "phase": 2,
+    "q": "工務店が初めての相談会を開く"
+   },
+   {
+    "A": "保管場所を前提に配置を試算",
+    "B": "従業員数で必要量を試算",
+    "domain": "sales",
+    "phase": 2,
+    "q": "企業向け防災備蓄の案内"
+   },
+   {
+    "A": "保護者向けに休日の予約枠を設ける",
+    "B": "校内で一斉採寸を行う",
+    "domain": "sales",
+    "phase": 1,
+    "q": "学校の制服採寸サービスを提案"
+   },
+   {
+    "A": "通勤圏ごとの生活情報を充実",
+    "B": "職種別の専門情報を充実",
+    "domain": "business",
+    "phase": 0,
+    "q": "地域密着の求人サービスを運営"
+   },
+   {
+    "A": "熟練者が遠隔で支援する仕組みを作る",
+    "B": "未経験者の育成コースを作る",
+    "domain": "business",
+    "phase": 1,
+    "q": "空調工事の人材不足が続く"
+   },
+   {
+    "A": "法人向けの専用手帳を受注",
+    "B": "既存利用者に差し替え用紙を販売",
+    "domain": "business",
+    "phase": 1,
+    "q": "手帳メーカーの新しい収入源"
+   },
+   {
+    "A": "段取り替えの設備を導入",
+    "B": "近隣工場と繁忙を分担",
+    "domain": "business",
+    "phase": 0,
+    "q": "金属加工の小ロット注文が増えた"
+   },
+   {
+    "A": "会場での体験ブースを提供",
+    "B": "年間の広報物に企業名を掲載",
+    "domain": "sales",
+    "phase": 0,
+    "q": "地域の音楽祭で協賛を募る"
+   },
+   {
+    "A": "地元楽器店を認定修理店にする",
+    "B": "郵送修理の窓口を一本化",
+    "domain": "business",
+    "phase": 1,
+    "q": "楽器メーカーの修理依頼が遠方から届く"
+   },
+   {
+    "A": "責任者を案件ごとに二人置く",
+    "B": "定例の相互点検に時間を割く",
+    "domain": "business",
+    "phase": 1,
+    "q": "広告運用の案件管理が属人化"
+   },
+   {
+    "A": "実際の一便を地図で再現",
+    "B": "配車担当の朝の作業を時間で比較",
+    "domain": "sales",
+    "phase": 1,
+    "q": "物流会社に配車支援を提案する入口"
+   },
+   {
+    "A": "農繁期前に実演会を開く",
+    "B": "収穫後に費用対効果を相談する",
+    "domain": "sales",
+    "phase": 0,
+    "q": "農機具を地域の生産者に紹介"
+   },
+   {
+    "A": "受け取り時間に応じ価格を変える",
+    "B": "予約専用品の種類を減らす",
+    "domain": "business",
+    "phase": 2,
+    "q": "繁忙期に受注が集中するケーキ店"
+   },
+   {
+    "A": "現地の修理業者に交換部品を提案",
+    "B": "現地の装置メーカーに標準採用を提案",
+    "domain": "sales",
+    "phase": 0,
+    "q": "部品メーカーが海外代理店を開拓"
+   },
+   {
+    "A": "家賃の高い駅前で回転を重視",
+    "B": "郊外で駐車場と客席を広く取る",
+    "domain": "business",
+    "phase": 0,
+    "q": "飲食店の新しい立地を検討"
+   },
+   {
+    "A": "濃縮液の小型パック",
+    "B": "返却式の大型容器",
+    "domain": "business",
+    "phase": 2,
+    "q": "業務用洗剤の容器を見直す"
+   },
+   {
+    "A": "照明と録音を自社でそろえる",
+    "B": "編集室を増やし撮影機材は借りる",
+    "domain": "business",
+    "phase": 0,
+    "q": "映像制作の設備投資"
+   },
+   {
+    "A": "施術中に使い方を案内",
+    "B": "会計時に髪質別の選び方を渡す",
+    "domain": "sales",
+    "phase": 2,
+    "q": "美容院の物販を伸ばしたい"
+   },
+   {
+    "A": "色を絞って即納分を確保",
+    "B": "多色を受注生産でそろえる",
+    "domain": "business",
+    "phase": 1,
+    "q": "小型家電の新ブランドの初期在庫"
+   },
+   {
+    "A": "全顧客の定型荷物だけを扱う",
+    "B": "一つの顧客の全荷物を扱う",
+    "domain": "business",
+    "phase": 2,
+    "q": "新しい物流センターの試験運用"
+   },
+   {
+    "A": "発行頻度を下げて特集を充実",
+    "B": "紙版のページを減らしウェブで補完",
+    "domain": "business",
+    "phase": 1,
+    "q": "月刊誌の印刷原価が上昇"
+   },
+   {
+    "A": "今の人気商品を他の動物種へ展開",
+    "B": "同じ動物種の年齢別に展開",
+    "domain": "business",
+    "phase": 1,
+    "q": "ペット用品の品ぞろえを拡張"
+   },
+   {
+    "A": "月次決算の早期化を説明",
+    "B": "節税の年間予定表を見せる",
+    "domain": "sales",
+    "phase": 0,
+    "q": "会計事務所の見込み客相談に対応"
+   },
+   {
+    "A": "試着用のサンプルを発送",
+    "B": "購入者の着用データから推薦",
+    "domain": "business",
+    "phase": 2,
+    "q": "衣料品のサイズ返品が増加"
+   },
+   {
+    "A": "採用後のフォロー内容を見せる",
+    "B": "候補者対応の手間を見積もる",
+    "domain": "sales",
+    "phase": 0,
+    "q": "採用支援の見積もりで価格差を説明"
+   },
+   {
+    "A": "贈答用の限定包装を見せる",
+    "B": "生産者の実演販売を提案",
+    "domain": "sales",
+    "phase": 1,
+    "q": "地方の特産品を百貨店へ提案"
+   },
+   {
+    "A": "上司が成長を確認する方法を訴求",
+    "B": "参加者本人の行動変化を訴求",
+    "domain": "sales",
+    "phase": 2,
+    "q": "経営者研修を法人に提案"
+   },
+   {
+    "A": "独自取材の記事を有料化",
+    "B": "検索可能な過去資料を有料化",
+    "domain": "business",
+    "phase": 2,
+    "q": "専門ニュースの有料部分を決める"
+   },
+   {
+    "A": "小型の出張整備車を複数導入",
+    "B": "大型車対応の一拠点を建設",
+    "domain": "business",
+    "phase": 2,
+    "q": "商用車の整備拠点を拡大"
+   },
+   {
+    "A": "故障箇所の発見を来場者が体験",
+    "B": "実工場の映像で検出の流れを見せる",
+    "domain": "sales",
+    "phase": 1,
+    "q": "産業用カメラの展示会ブース"
+   },
+   {
+    "A": "幹事の準備が楽な一括プラン",
+    "B": "好みに合わせて選べる料理プラン",
+    "domain": "sales",
+    "phase": 0,
+    "q": "レストランの宴会予約を増やす"
+   },
+   {
+    "A": "通勤前の短いクラス",
+    "B": "週末の長いクラス",
+    "domain": "business",
+    "phase": 2,
+    "q": "フィットネス教室の新しい時間帯"
+   },
+   {
+    "A": "予約前の質問例を翻訳する",
+    "B": "口コミの訳抜けを示す",
+    "domain": "sales",
+    "phase": 2,
+    "q": "老舗旅館へ外国語案内を売る"
+   },
+   {
+    "A": "長期契約の安定料金を前面に出す",
+    "B": "短期の繁忙対応を前面に出す",
+    "domain": "sales",
+    "phase": 2,
+    "q": "レンタル倉庫の空きを埋める"
+   },
+   {
+    "A": "参加者同士の共同制作を軸にする",
+    "B": "現地企業との対話を軸にする",
+    "domain": "sales",
+    "phase": 2,
+    "q": "旅行会社の団体研修プラン"
+   },
+   {
+    "A": "異業種も含む完成例を並べる",
+    "B": "似た顧客の制作過程を詳しく説明",
+    "domain": "sales",
+    "phase": 1,
+    "q": "デザイン会社の作品集を初商談で使う"
+   },
+   {
+    "A": "作画の一部を外注し表現の幅を残す",
+    "B": "既存の素材を再利用し世界観を統一",
+    "domain": "business",
+    "phase": 0,
+    "q": "ゲーム開発の制作期間を短縮"
+   }
+  ]
+ ],
+ "packets": {
+  "000G": [
+   "AAABAAAAABAABBBBBABABBAABAAAABBBBABBBABAAAAAABBAAB",
+   23440,
+   205
+  ],
+  "000GG": [
+   "AAABAABAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "000GM": [
+   "ABABBABAABAABABABABABBABBAAAABBBBBBBBABAAAAAABBBAB",
+   22945,
+   6261
+  ],
+  "000GO": [
+   "AAABAABAABAABBBBBABABBAABAAAABBBAABBAABAAAABABBABB",
+   5521,
+   255
+  ],
+  "000M": [
+   "ABABAABAABABBABABABABBABBAAAABBBBABBBABAAAABABBABB",
+   22671,
+   3232
+  ],
+  "000MG": [
+   "AAABAABAABAABBBBBABABBAABAAAABBBBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "000MM": [
+   "ABABAABAABABBABABABABBABBAAAABBBBABBBABAAAABABBABB",
+   22949,
+   5173
+  ],
+  "000MO": [
+   "AAABAABAABABBABBBABABBAABAAAABBABABBAABAAAABABBABB",
+   5521,
+   255
+  ],
+  "000O": [
+   "AAABAABAABAABAAABABABAAABABABBBAAABBAABAAABAABBABB",
+   5131,
+   255
+  ],
+  "000OG": [
+   "AAABAABAABAABBBBBABABBAABAAABBBBBABBBABAAAAABBBABB",
+   23723,
+   356
+  ],
+  "000OM": [
+   "ABABAABAABAABABABABABBABBABAABBBBABBBABAAAABABBABB",
+   22940,
+   5603
+  ],
+  "000OO": [
+   "AAABAABAABAABABBBABABBAABABABBBAAABBAABAAABAABBABB",
+   5521,
+   255
+  ],
+  "001G": [
+   "AAABAABAABAABBBBBABABBAABAAAABABBABBBABAAAAABBBAAB",
+   23440,
+   205
+  ],
+  "001GG": [
+   "AAABAAAAABAABBBBBABABBAABAAAABABBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "001GM": [
+   "ABABBABAABAABABABABABBAABAAAABBBBABBBABAAAABABBAAB",
+   22942,
+   5782
+  ],
+  "001GO": [
+   "AAABAABAABAABBBBBABABBAABAAAABBBBABBAABAAAAAABBABB",
+   5521,
+   255
+  ],
+  "001M": [
+   "BBABAABAABABBABABABABBABBAAAABBBBABBBABAAAABABBABB",
+   22666,
+   3613
+  ],
+  "001MG": [
+   "AAABAAAAABAABBBBBABABBAABAAABBBBBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "001MM": [
+   "ABABAABAABABBABABABABBABBAAAABBBBABBBABAAAABABBABB",
+   22947,
+   5139
+  ],
+  "001MO": [
+   "AAABAABAABAABABBBABABBAABAAAABBBBABBAABAAAABABBABB",
+   5521,
+   255
+  ],
+  "001O": [
+   "AAABAABAABAABAAABABABBAABABABBBAAABBAABAAABAABBABB",
+   5131,
+   255
+  ],
+  "001OG": [
+   "AAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "001OM": [
+   "ABABAABAABAABABABABABAAABABAABBBBABBBABAAAAAABBABB",
+   22943,
+   6424
+  ],
+  "001OO": [
+   "AAABAABAABAABAABBABABBAABABABBBAAABBAABAAABAABBABB",
+   5521,
+   255
+  ],
+  "010G": [
+   "AAABAAAAABAABBBBBABABBAABAAAABABBABBBABAAAAAABBAAB",
+   23436,
+   205
+  ],
+  "010GG": [
+   "AAABAAAAABAABABBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23719,
+   356
+  ],
+  "010GM": [
+   "ABABAABAABAABABBBABABBAABAAAABABBABBBABAAAABABBAAB",
+   22942,
+   6849
+  ],
+  "010GO": [
+   "AAABAABAABAABABBBBBABBAABAAAABBABABBBABAAABBABBABB",
+   5518,
+   255
+  ],
+  "010M": [
+   "ABABAABAABAABABBBABABAABBAAAABBBBABBBABAAAABABBBAB",
+   22666,
+   3413
+  ],
+  "010MG": [
+   "AAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23719,
+   356
+  ],
+  "010MM": [
+   "ABABAABAABAABABBBABABAABBAAAABBBBABBBABAAAABABBBAB",
+   22945,
+   6481
+  ],
+  "010MO": [
+   "AAABAABAABAABABBBABABBABBAAAABBBBABBBABAAABBABBABB",
+   5518,
+   255
+  ],
+  "010O": [
+   "AAAAAABAABAABAABBABABBAABAAABBBAAABBAABAAABBABBABB",
+   5128,
+   255
+  ],
+  "010OG": [
+   "AAABAABAABAABBBBBABABBAABAAAABABBABBBABAAAAAABBABB",
+   23719,
+   205
+  ],
+  "010OM": [
+   "ABABAABAABAABABABABABBAABAAAABBBBABBBABAAAABABBBAB",
+   22949,
+   6529
+  ],
+  "010OO": [
+   "AAAAAABAABAABABBBABABBAABAAABBBAAABBAABAAABBABBABB",
+   5518,
+   255
+  ],
+  "011G": [
+   "AAABAAAAABAABBBBBABABBAABAAAABABBABBBABAAAAABBBABB",
+   23436,
+   205
+  ],
+  "011GG": [
+   "BAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAAABBABB",
+   23719,
+   205
+  ],
+  "011GM": [
+   "ABABAABAABAABABBBABABBAABAAAABBBBBBBBABAAAABABBAAB",
+   22942,
+   5298
+  ],
+  "011GO": [
+   "AAABAABAABAABABBBBBABBAABAAAABBABABBBABAAAABABBABB",
+   5518,
+   255
+  ],
+  "011M": [
+   "ABABAABAABABBABBBABABBABBAAAABBBBABBBABAAAABABBBAB",
+   22670,
+   3060
+  ],
+  "011MG": [
+   "AAABAAAAABAABABBBABABBAABAAABBABBABBBABAAAAAABBABB",
+   23719,
+   205
+  ],
+  "011MM": [
+   "ABABAABAABAABABBBABABAABBAAAABBBBABBBABAAAABABBBAB",
+   22941,
+   5769
+  ],
+  "011MO": [
+   "AAABAABAABAABABBBBBABBAABAAAABBABABBAABAAAABABBBBB",
+   5518,
+   255
+  ],
+  "011O": [
+   "AAAAAABAABAABAABBABABBAABAAABBBAAABBABBAAABAABBABB",
+   5128,
+   255
+  ],
+  "011OG": [
+   "AAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAAABBABB",
+   23719,
+   205
+  ],
+  "011OM": [
+   "ABABAABAABAABABBBABABBAABAAAABBBBABBBABAAABBABBAAB",
+   22932,
+   5952
+  ],
+  "011OO": [
+   "AAAAAABAABAABABBBABABBAABAAABBBAAABBAABAAABBABBABB",
+   5518,
+   255
+  ],
+  "020G": [
+   "AAABAAAAABAABBBBBABABBAABAAAABABBABBBABAAAAABBBABB",
+   23440,
+   205
+  ],
+  "020GG": [
+   "AAABAABAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "020GM": [
+   "ABABAABAABAABABBBABABAAABAAAABBBBABBBABAAAABABBBAB",
+   22939,
+   5664
+  ],
+  "020GO": [
+   "AAABAABAABAABBBBBABABBAABAAAABBAAABBAABAAABBABBABB",
+   5521,
+   255
+  ],
+  "020M": [
+   "BBABAABAABABBABABABABBABBAAAABBBBABBBABAAAABABBBAB",
+   22668,
+   3356
+  ],
+  "020MG": [
+   "AAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAAABBAAB",
+   23723,
+   205
+  ],
+  "020MM": [
+   "BBABAABAABAABABABABABBAABAAAABBBBBBBBABAAAABABBBAB",
+   22948,
+   6012
+  ],
+  "020MO": [
+   "BBABAABAABAABABBBABABBABBAAAABBBAABBBABAAABBABBABB",
+   5521,
+   255
+  ],
+  "020O": [
+   "AAABAABAABAABABBBABABBAABAAAABBAAABBAABAAABAABBBBB",
+   5131,
+   255
+  ],
+  "020OG": [
+   "AAABAAAAABAABABBBABABBAABAAAABABBABBBABAAAAABBBAAB",
+   23723,
+   205
+  ],
+  "020OM": [
+   "ABABBABAABAABABABABABAABBAAAABABBBBBBABAAAABABBAAB",
+   22949,
+   5420
+  ],
+  "020OO": [
+   "AAABAABAABAABABBBABABBAABAAAABBAAABBAABAAABAABBBBB",
+   5521,
+   255
+  ],
+  "021G": [
+   "AAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23440,
+   205
+  ],
+  "021GG": [
+   "AAABAABAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "021GM": [
+   "ABABAABAABAABABABABABAABBAAAABBBBBBBBABAAAABABBAAB",
+   22942,
+   6029
+  ],
+  "021GO": [
+   "AAABAABAABAABBBBBABABBAABAAAABBAAABBBABAAABBABBABB",
+   5521,
+   255
+  ],
+  "021M": [
+   "BBAAAABAABABBABABABABAABBAAAABBBBABBBABAAAAAABBABB",
+   22676,
+   4482
+  ],
+  "021MG": [
+   "AAABAAAAABAABBBBBABABBAABAAABBABBABBBABAAAAABBBAAB",
+   23723,
+   205
+  ],
+  "021MM": [
+   "ABABAABAABAABABABABABBABBAAAABBBBABBBABAAAABABBBAB",
+   22946,
+   6750
+  ],
+  "021MO": [
+   "BAABAABAABAABABABABABBABBAAAABBBAABBAABAAABBABBABB",
+   5521,
+   255
+  ],
+  "021O": [
+   "AAAAAABAABAABABBBABABBABBAAABBBAAABBAABAAABBABBAAB",
+   5131,
+   255
+  ],
+  "021OG": [
+   "AAABAAAAABAABBBBBABABBAABAAAABABBABBBABAAAAABBBABB",
+   23723,
+   205
+  ],
+  "021OM": [
+   "ABABAABAABAABABBBABABBAABAAAABBBBABBBABAAAAAABBBBB",
+   22949,
+   5420
+  ],
+  "021OO": [
+   "AAABAABAABAABABBBABABBAABAAAABBAAABBAABAAABAABBABB",
+   5521,
+   255
+  ],
+  "100G": [
+   "BABABAABBABAABBBAAAAABBBABABAAAABBBABAABAAAAAABBBB",
+   23470,
+   205
+  ],
+  "100GG": [
+   "BAAABAABBAAAABBBABBAABBBABABAAAABBBABAABAAAAAABBBB",
+   23753,
+   205
+  ],
+  "100GM": [
+   "BBBBBBABBAABAAABAABBABBABBABABAABBBBBAABAAAAABABBB",
+   22965,
+   6022
+  ],
+  "100GO": [
+   "BABABBABBBBAABBBABAAABBBABABAAAABBBABAABAAAAAABBBB",
+   5554,
+   255
+  ],
+  "100M": [
+   "BBBABBABBABAAAABABBAABBBABABABAABBBBBABAAABAAAABBB",
+   22701,
+   3544
+  ],
+  "100MG": [
+   "BBBABAABBAAAABBBABBAABBBABABAAAABBBABABBAAAAAABBBB",
+   23753,
+   356
+  ],
+  "100MM": [
+   "BBBBBBBBBAABAAABABBAABBBABABABAABABBBABAAABAAAABBB",
+   22967,
+   4585
+  ],
+  "100MO": [
+   "BABABBABBBBAABBBABBAABBBABABABAABBBABABAAAAAAAABBB",
+   5554,
+   255
+  ],
+  "100O": [
+   "BABABBBBBBAAABBBABAAABABABABAAAABBBABAABAAAAABBBBB",
+   5164,
+   255
+  ],
+  "100OG": [
+   "BABABAABBAAAABBBAAAAABBBABABAAAABBBABBABAAAAAABBBB",
+   23753,
+   205
+  ],
+  "100OM": [
+   "BBBBBBBBBAABAAABAAABBBBBABABAAAABBBBBBABAAAAAABBBB",
+   22968,
+   4963
+  ],
+  "100OO": [
+   "BABABBBBBBAAABBBABAAABABABABABAABBBABAABAAAAAABBBB",
+   5554,
+   255
+  ],
+  "101G": [
+   "BBBABAABBAAAABBBABBAABBBABABAAAABBBABAABAAAAAABBBB",
+   23470,
+   205
+  ],
+  "101GG": [
+   "BAAABAABBAAAABBBAABAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23753,
+   205
+  ],
+  "101GM": [
+   "BABABBABBAABAAABAABAABBBABABABAABABBBAABAAAAAAABBB",
+   22974,
+   5130
+  ],
+  "101GO": [
+   "BABABBABBBBAABBBAAAAABBBABABAAAABBBABAABAAAAAABBBB",
+   5554,
+   255
+  ],
+  "101M": [
+   "BBBBBBBABABBAAABAABBABBBABABABAABBBBBABBBAAAABABBB",
+   22695,
+   3526
+  ],
+  "101MG": [
+   "BABABAABBAAAABBBAABAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23753,
+   205
+  ],
+  "101MM": [
+   "BABABBABBABBAAABAABAABBBABABABAABBBBBABBAABAAAABBB",
+   22967,
+   5253
+  ],
+  "101MO": [
+   "BABABBABBBBAABBBABBAABBBABABABAABBBABABAAAAAAAABBB",
+   5554,
+   255
+  ],
+  "101O": [
+   "BABBBBBBBBAAABBBAAAAABABABABAAAABBBABAAAAAAAAABBBB",
+   5164,
+   255
+  ],
+  "101OG": [
+   "BAAABAABBAAAABBBABAAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23753,
+   205
+  ],
+  "101OM": [
+   "BABABBBBBAABAABBABBAABBBABABABAABBBABAABAAAAAABBBB",
+   22976,
+   6221
+  ],
+  "101OO": [
+   "BABABBBBBBAAABBBABAAABABABABABAABBBABAABAAAAABABBB",
+   5554,
+   255
+  ],
+  "110G": [
+   "BBBABAABBAAAABBBABBAABBBABABAAAABBBABABBAAAAAABBBB",
+   23474,
+   205
+  ],
+  "110GG": [
+   "BAAABAABBAAAABBBABBAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "110GM": [
+   "BBBABBAABAABAAABABBAABBBABABABAABBBBBABBAAAAAAABBB",
+   22976,
+   5787
+  ],
+  "110GO": [
+   "BABABBABBBAAABBBABAAABABABABAAAABBBABABBAAAAAABBBB",
+   5557,
+   255
+  ],
+  "110M": [
+   "BABBBBBBBAABAABBABBBABBBABABABAABBBBBABBBAAAAAABBB",
+   22701,
+   3737
+  ],
+  "110MG": [
+   "BABBBAABBAAAABBBAABAABBBABABAAAABBBBBABBAAAAAABBBB",
+   23757,
+   205
+  ],
+  "110MM": [
+   "BBBABBBABAAAAABBAABBABBBABABABAAABBBBABBAAAAABABBB",
+   22967,
+   5684
+  ],
+  "110MO": [
+   "BABABBBBBBABABBBABBBABABABABABAABBBABABAAAAAAAABBB",
+   5557,
+   255
+  ],
+  "110O": [
+   "BABABBBBBBBAABBBABBAABABABABAAAAABBABABAAAAAABBBBB",
+   5167,
+   255
+  ],
+  "110OG": [
+   "BABABAABBAAAABBBABBAABBBABABAAAABBBABAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "110OM": [
+   "BBBABBBBBAABAAABABBAABBBABABAAAABBBABABBAAAAAAABBB",
+   22974,
+   5956
+  ],
+  "110OO": [
+   "BABABBBBBBBAABBBABBAABABABABAAAAABBABABAAAAAAABBBB",
+   5557,
+   255
+  ],
+  "111G": [
+   "BABBBAABBAAAABBBABBAABBBABABAAAABBBABABBAAAAAABBBB",
+   23474,
+   205
+  ],
+  "111GG": [
+   "BABABAABBAAAABBBABBAABBBABABAAAABBBABABBAAAAAABBBB",
+   23757,
+   205
+  ],
+  "111GM": [
+   "BABBBBAABAABAAABAABAABBBABABAAAAAABABABBAAAAAAABBB",
+   22966,
+   5912
+  ],
+  "111GO": [
+   "BABABBABBBAAABBBABBAABABABABAAAABBBABAABAAAAAABBBB",
+   5557,
+   255
+  ],
+  "111M": [
+   "BABABBAABAABAAABAABAABBBABABABAAABBBBABAAAAAAAABBB",
+   22696,
+   3276
+  ],
+  "111MG": [
+   "BAAABAABBAAAABBBABBAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "111MM": [
+   "BABBBBBBBAABAABBABBBABBBABABABAABBBBBABBBAAAAAABBB",
+   22970,
+   6140
+  ],
+  "111MO": [
+   "BABABBBBBBABABBBABABABABABABABAABBBABABBAAAAAAABBB",
+   5557,
+   255
+  ],
+  "111O": [
+   "BBBABBBBBBBAABBBABBAABABABABAAAAABBABAAAAAAAABBBBB",
+   5167,
+   255
+  ],
+  "111OG": [
+   "BAAABAABBAAAABBBABBAABBBABABAAAABBBABABBAAAAAABBBB",
+   23757,
+   205
+  ],
+  "111OM": [
+   "BABBBBBBBAABAABBABBAABBBABABABAABABBBABBAAAAAAABBB",
+   22966,
+   4383
+  ],
+  "111OO": [
+   "BABABBBBBBBAABBBABAAABABABABAAAAABBABABAAAAAAABBBB",
+   5557,
+   255
+  ],
+  "120G": [
+   "BABABAABBAAAABBBAABAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23474,
+   205
+  ],
+  "120GG": [
+   "BABABAABBAAAABBBAABAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23757,
+   356
+  ],
+  "120GM": [
+   "BABABBABBAABAABBAABAABBBABABABAABBBBBAABAAAAAABBBB",
+   22974,
+   6040
+  ],
+  "120GO": [
+   "BABABBABBBAAABBBAAAAABBBABABAAAABBBABAABAAAAAABBBB",
+   5557,
+   255
+  ],
+  "120M": [
+   "BABABBABBAABAAABAABBABBBABABABAABABBBAABAAAAAAABBB",
+   22703,
+   3205
+  ],
+  "120MG": [
+   "BABABAABBAAAABBBAABAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "120MM": [
+   "BBBABBBBBAABAAABAABBABBBABABABAABABBBAABAAAAAAABBB",
+   22968,
+   6434
+  ],
+  "120MO": [
+   "BABABBABBBAAABBBAAABABBAABABABAABBBABAABAAAAABABBB",
+   5557,
+   255
+  ],
+  "120O": [
+   "BABBBBBBBBAAABBBAAAAAAABABABABAABBBABAABAAAAAAABBB",
+   5167,
+   255
+  ],
+  "120OG": [
+   "BABABAABBAAAABBBABAAABBBABABAAAABBBABAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "120OM": [
+   "BABBBBBBBAABAABBAABAABBBABABABAABBBBBBABAAAAAAABBB",
+   22962,
+   5419
+  ],
+  "120OO": [
+   "BABBBBBBBBAAABBBAAAAAAABABABABAAABBABAABAAAAAAABBB",
+   5557,
+   255
+  ],
+  "121G": [
+   "BABABAABBAAAABBBABBAABBBABABAAAABBBBBBABAAAAAABBBB",
+   23474,
+   205
+  ],
+  "121GG": [
+   "BAAABAABBAAAABBBAABAABBBABABAAAABBBABAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "121GM": [
+   "BABABBBBBAABAABBAABAABBBABABABAABBBBBAABAAAAAABBBB",
+   22970,
+   5018
+  ],
+  "121GO": [
+   "BABABBABBBAAABBBAAAAABBBABABAAAABBBABAABAAAAAABBBB",
+   5557,
+   255
+  ],
+  "121M": [
+   "BABBBBBABBABAAABAABAABBBABBBABAAABBBBAAAAAAAAAABBB",
+   22695,
+   3210
+  ],
+  "121MG": [
+   "BAAABAABBAAAABBBAABAABBBABABAAAABBBBBAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "121MM": [
+   "BABABBABBAABAAABAABBABBBABABABAABABBBAABAAAAAAABBB",
+   22973,
+   5363
+  ],
+  "121MO": [
+   "BABABBABBBAAABBBAABBABBBABABABAABBBABAABAAAAAAABBB",
+   5557,
+   255
+  ],
+  "121O": [
+   "BABBBBBBBBBAABBBAAAAAABBABABABAABBBABBAAAAAAAAABBB",
+   5167,
+   255
+  ],
+  "121OG": [
+   "BABABAABBAAAABBBAABAABBBABABAAAABBBABAABAAAAAABBBB",
+   23757,
+   205
+  ],
+  "121OM": [
+   "BBBABBAABAABAABBAABBABBBABABABAABBBBBAABAAAAAAABBB",
+   22972,
+   4586
+  ],
+  "121OO": [
+   "BABBBBBBBBAAABBBAAAAAAABABABABAABBBABAABAAAAAAABBB",
+   5557,
+   255
+  ]
+ }
+}
