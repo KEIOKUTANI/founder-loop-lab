@@ -1,0 +1,19 @@
+{
+  "clean": [],
+  "stale": [
+    {
+      "width": 390,
+      "case": "B",
+      "check": "transfer",
+      "expected": "裏庭の棚 B",
+      "actual": "北門の棚 A"
+    },
+    {
+      "width": 1280,
+      "case": "B",
+      "check": "transfer",
+      "expected": "裏庭の棚 B",
+      "actual": "北門の棚 A"
+    }
+  ]
+}

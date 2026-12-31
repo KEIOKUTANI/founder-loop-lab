@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苗の共同受取 | 架空LP</title>
+<style>
+body{margin:0;background:#f4f5ed;color:#192f24;font:1rem/1.55 system-ui}
+main{box-sizing:border-box;width:min(100%,42rem);margin:auto;padding:2rem clamp(1rem,5vw,3rem)}
+label,output{display:block;font-weight:700;margin-top:1rem}
+select,button,textarea{box-sizing:border-box;width:100%;font:inherit;min-height:44px;border-radius:.5rem;padding:.5rem}
+button{margin-top:1rem;border:0;background:#1b573b;color:white;font-weight:700}
+textarea{background:#fff;color:inherit}
+</style>
+<main>
+<h1>苗の共同受取</h1>
+<p>申込済みの苗を、指定の棚で受け取れます。区画を選ぶと案内が表示されます。</p>
+<label for="plot">区画を選ぶ</label>
+<select id="plot"><option value="A">区画 A</option><option value="B">区画 B</option></select>
+<button id="show" type="button">受取場所を表示</button>
+<output id="directions" aria-live="polite"></output>
+<label for="transfer">案内文</label>
+<textarea id="transfer" readonly></textarea>
+</main>
+<script>
+const directions = {A:'北門の棚 A', B:'裏庭の棚 B'};
+const plot = document.querySelector('#plot');
+const shown = document.querySelector('#directions');
+const text = document.querySelector('#transfer');
+document.querySelector('#show').addEventListener('click', () => {
+  shown.value = directions[plot.value];
+  if (!new URLSearchParams(location.search).has('stale') || !text.value) text.value = shown.value;
+});
+</script>

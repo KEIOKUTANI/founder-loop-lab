@@ -1,0 +1,8 @@
+{
+  "name": "lp-check-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"demo": "node demo.mjs", "check": "node check.mjs"},
+  "devDependencies": {"playwright": "1.66.0"}
+}
